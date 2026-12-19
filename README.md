@@ -41,6 +41,12 @@ An enterprise-style prototype featuring risk-based prioritization, asset critica
 
 [View Project 2](https://github.com/ajibey/enterprise-vulnerability-management-dashboard)
 
+3. Vulnerability Intelligence & Risk Prioritization Platform
+   
+A vulnerability intelligence dashboard that combines CVSS, EPSS, known-exploited vulnerability indicators (KEV), asset criticality, and internet exposure to prioritize remediation.
+
+[View Project 3](https://github.com/ajibey/vulnerability-intelligence-risk-prioritization)
+
 Currently Developing
 
 - More advanced vulnerability risk-scoring models
