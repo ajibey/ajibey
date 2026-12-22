@@ -1,5 +1,3 @@
-Hi there
-
 I'm Bade 
 
 Cybersecurity | Vulnerability Management | Security Risk Analysis Professional
