@@ -19,14 +19,6 @@ Areas of Focus
 - Exposure Management
 - GRC and Security Risk Management
 
-Technical Skills
-
-- **Programming:** Python
-- **Data Analysis:** Pandas, CSV
-- **Dashboards:** Streamlit
-- **Security Concepts:** Vulnerability assessment, risk scoring, remediation tracking, SLA monitoring
-- **Tools and Platforms:** Git, GitHub, Windows
-
 Featured Projects
 
 1. Vulnerability Management Dashboard
@@ -47,6 +39,13 @@ A vulnerability intelligence dashboard that combines CVSS, EPSS, known-exploited
 
 [View Project 3](https://github.com/ajibey/vulnerability-intelligence-risk-prioritization)
 
+4. Automated Vulnerability Scanner Integration & Risk Management Platform
+A Python-based platform for importing, normalizing, and analyzing Tenable Nessus and Qualys VMDR scan results through a centralized vulnerability management dashboard.
+
+Technologies: Python, Pandas, Streamlit, SQLite, Plotly, Pytest
+
+[View Project 4](https://github.com/ajibey/automated-vulnerability-scanner-integration)
+
 Currently Developing
 
 - More advanced vulnerability risk-scoring models
@@ -56,4 +55,4 @@ Currently Developing
 - Security metrics and executive dashboards
 
 
-*This portfolio contains educational and demonstration projects. Project capabilities are described in each repository's documentation.*
+This portfolio contains educational and demonstration projects. Project capabilities are described in each repository's documentation.*
